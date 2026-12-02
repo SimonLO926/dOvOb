@@ -33,6 +33,11 @@ export const TEXT = {
     lotteryTitle: '3D六合彩攪珠機', lotteryDescription: '立體攪珠與開獎模擬',
     certificateTitle: 'PDF 獎狀生成器', certificateDescription: '製作與輸出 PDF 獎狀',
     scoreboardTitle: '比賽計分器', scoreboardDescription: '為 3 至 6 位參賽者判定及計分，並分開管理比賽和收拾時間。',
+    sitoolsTag: '本機處理 · 無需上傳',
+    sitoolsDescription: '離線小工具與單據整理合集，支援本機 OCR 與 PDF 排版，檔案全程本機處理、無需上傳。',
+    sitoolsChipReceipt: '單據整理', sitoolsChipOcr: '離線 OCR', sitoolsChipPdf: '匯出 PDF',
+    sitoolsAction: '進入合集', sitoolsNewTab: '外部新分頁',
+    sitoolsExternalHint: '（於新分頁開啟外部網站）',
   },
   'zh-Hans': {
     description: 'Simon Lo 的个人网站，收录互动实验、实用工具与旅行记录。',
@@ -66,6 +71,11 @@ export const TEXT = {
     lotteryTitle: '3D六合彩摇奖机', lotteryDescription: '立体摇奖与开奖模拟',
     certificateTitle: 'PDF 奖状生成器', certificateDescription: '制作与导出 PDF 奖状',
     scoreboardTitle: '比赛计分器', scoreboardDescription: '为 3 至 6 位参赛者判定和计分，并分别管理比赛和收拾时间。',
+    sitoolsTag: '本地处理 · 无需上传',
+    sitoolsDescription: '离线小工具与单据整理合集，支持本地 OCR 与 PDF 排版，文件全程本地处理、无需上传。',
+    sitoolsChipReceipt: '单据整理', sitoolsChipOcr: '离线 OCR', sitoolsChipPdf: '导出 PDF',
+    sitoolsAction: '进入合集', sitoolsNewTab: '外部新标签页',
+    sitoolsExternalHint: '（在新标签页打开外部网站）',
   },
   en: {
     description: 'Simon Lo’s personal website: interactive experiments, useful tools, and travel journals.',
@@ -99,6 +109,11 @@ export const TEXT = {
     lotteryTitle: '3D Mark Six Simulator', lotteryDescription: 'A 3D lottery ball machine and draw simulation.',
     certificateTitle: 'PDF Certificate Generator', certificateDescription: 'Create and export PDF certificates.',
     scoreboardTitle: 'Match Scoreboard', scoreboardDescription: 'Judge and score 3 to 6 participants, with separate match and cleanup timers.',
+    sitoolsTag: 'Local only · No upload',
+    sitoolsDescription: 'Offline browser utilities including a receipt organizer with local OCR, background trim, and PDF layout. Everything stays on your device.',
+    sitoolsChipReceipt: 'Receipts', sitoolsChipOcr: 'Offline OCR', sitoolsChipPdf: 'PDF export',
+    sitoolsAction: 'Open collection', sitoolsNewTab: 'External · New tab',
+    sitoolsExternalHint: ' (opens external site in a new tab)',
   },
   ja: {
     description: 'Simon Lo の個人サイト。インタラクティブな実験、便利なツール、旅の記録を紹介しています。',
@@ -132,6 +147,11 @@ export const TEXT = {
     lotteryTitle: '3Dマークシックス抽選機', lotteryDescription: '立体的な抽選機と宝くじの抽選シミュレーション。',
     certificateTitle: 'PDF賞状ジェネレーター', certificateDescription: 'PDFの賞状を作成して書き出します。',
     scoreboardTitle: '試合スコアボード', scoreboardDescription: '3〜6 人の参加者を判定・採点し、競技と片付けの時間を別々に計れます。',
+    sitoolsTag: 'ローカル処理 · 送信なし',
+    sitoolsDescription: 'オフラインで動くブラウザ小ツール集。レシート整理・オフラインOCR・PDFレイアウトに対応し、すべて端末内で完結します。',
+    sitoolsChipReceipt: 'レシート整理', sitoolsChipOcr: 'オフラインOCR', sitoolsChipPdf: 'PDF出力',
+    sitoolsAction: 'ツール集を開く', sitoolsNewTab: '外部サイト・別タブ',
+    sitoolsExternalHint: '（外部サイトを新しいタブで開きます）',
   },
 };
 

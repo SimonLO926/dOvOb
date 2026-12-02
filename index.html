@@ -371,6 +371,337 @@
       .project, .project-arrow, .project-preview { transition: none; }
       .project:hover, .project:focus-visible { transform: none; }
     }
+
+    /* Dedicated si's tools wide entry (isolated from .homepage-feature) */
+    .sitools-feature {
+      margin: -36px 0 72px;
+    }
+
+    .sitools-feature-link {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+      align-items: center;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, .1);
+      border-radius: 24px;
+      background:
+        radial-gradient(ellipse 68% 62% at 78% 48%, rgba(36, 48, 48, .56) 0%, rgba(10, 10, 11, 0) 72%),
+        radial-gradient(ellipse 52% 44% at 14% 100%, rgba(22, 34, 32, .34) 0%, rgba(10, 10, 11, 0) 68%),
+        #0a0a0b;
+      color: #efeee9;
+      box-shadow: 0 22px 48px rgba(10, 10, 11, .22);
+      text-decoration: none;
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .sitools-feature-link:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 28px 56px rgba(10, 10, 11, .3);
+    }
+
+    .sitools-feature-link:focus-visible {
+      outline: 3px solid #42695a;
+      outline-offset: 4px;
+    }
+
+    .sitools-feature-copy {
+      padding: clamp(28px, 4.8vw, 52px);
+    }
+
+    .sitools-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+      font: 600 11px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: #9b9ca2;
+    }
+
+    .sitools-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #5ce0b8;
+      box-shadow: 0 0 10px rgba(92, 224, 184, .8);
+      flex: none;
+    }
+
+    .sitools-pill {
+      padding: 5px 10px;
+      border: 1px solid rgba(255, 255, 255, .14);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .04);
+      color: #d9dcd7;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: .06em;
+      text-transform: none;
+    }
+
+    .sitools-feature-copy h2 {
+      margin: 0;
+      color: #efeee9;
+      font-size: clamp(2.1rem, 4.2vw, 3.6rem);
+      font-weight: 800;
+      line-height: 1.03;
+      letter-spacing: -.045em;
+    }
+
+    .sitools-feature-copy p {
+      max-width: 42ch;
+      margin: 16px 0 22px;
+      color: #a4a6ac;
+      font-size: 15px;
+      line-height: 1.65;
+      text-wrap: pretty;
+    }
+
+    .sitools-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin: 0 0 24px;
+    }
+
+    .sitools-tag {
+      padding: 5px 10px;
+      border: 1px solid rgba(255, 255, 255, .11);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, .045);
+      color: #cfd3d0;
+      font: 500 11px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      letter-spacing: .06em;
+    }
+
+    .sitools-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px 16px;
+    }
+
+    .sitools-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 999px;
+      background: #5ce0b8;
+      color: #0a0a0b;
+      font-size: 14px;
+      font-weight: 800;
+      line-height: 1.2;
+    }
+
+    .sitools-cta-arrow {
+      display: inline-block;
+      transition: transform .24s ease;
+    }
+
+    .sitools-feature-link:hover .sitools-cta,
+    .sitools-feature-link:focus-visible .sitools-cta {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .sitools-feature-link:hover .sitools-cta-arrow,
+    .sitools-feature-link:focus-visible .sitools-cta-arrow {
+      transform: translate(2px, -2px);
+    }
+
+    .sitools-ext-note {
+      font: 500 12px/1.3 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      letter-spacing: .04em;
+      color: #9b9ca2;
+    }
+
+    .sitools-sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    .sitools-feature-stage {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(24px, 3.6vw, 40px) clamp(24px, 4vw, 48px) clamp(24px, 3.6vw, 40px) clamp(12px, 2vw, 24px);
+    }
+
+    .sitools-crt-chassis {
+      width: 100%;
+      max-width: 470px;
+      padding: 14px 14px 16px;
+      border-radius: 22px;
+      background: linear-gradient(162deg, #dfe0db 0%, #c5c7c1 52%, #9fa29b 100%);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, .78),
+        inset 0 -3px 6px rgba(0, 0, 0, .32),
+        inset 2px 0 3px rgba(255, 255, 255, .32),
+        0 6px 0 #767972,
+        0 24px 44px rgba(0, 0, 0, .78),
+        0 0 0 1px rgba(255, 255, 255, .1);
+      transition: transform .32s cubic-bezier(.2, .8, .2, 1), box-shadow .32s ease;
+    }
+
+    .sitools-feature-link:hover .sitools-crt-chassis,
+    .sitools-feature-link:focus-visible .sitools-crt-chassis {
+      transform: translateY(-4px);
+      box-shadow:
+        inset 0 2px 1px rgba(255, 255, 255, .86),
+        inset 0 -3px 6px rgba(0, 0, 0, .3),
+        inset 2px 0 3px rgba(255, 255, 255, .38),
+        0 7px 0 #767972,
+        0 30px 54px rgba(0, 0, 0, .86),
+        0 0 36px rgba(92, 224, 184, .16);
+    }
+
+    .sitools-crt-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 0 6px 9px;
+      color: #4f524c;
+      font: 700 10px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .sitools-crt-vents {
+      display: flex;
+      gap: 4px;
+    }
+
+    .sitools-crt-vents i {
+      display: block;
+      width: 13px;
+      height: 2.5px;
+      border-radius: 2px;
+      background: rgba(36, 38, 34, .34);
+      box-shadow: 0 1px 0 rgba(255, 255, 255, .45);
+    }
+
+    .sitools-crt-bezel {
+      padding: 10px;
+      border-radius: 15px;
+      background: linear-gradient(180deg, #1a1d20 0%, #0f1113 100%);
+      box-shadow:
+        inset 0 3px 8px rgba(0, 0, 0, .86),
+        inset 0 -1px 1px rgba(255, 255, 255, .08),
+        0 1px 0 rgba(255, 255, 255, .55);
+    }
+
+    .sitools-crt-screen {
+      position: relative;
+      aspect-ratio: 16 / 10;
+      border-radius: 10px;
+      overflow: hidden;
+      background: radial-gradient(ellipse 85% 75% at 50% 44%, #182629 0%, #0d1316 68%, #080a0c 100%);
+      box-shadow: inset 0 0 24px rgba(0, 0, 0, .82);
+    }
+
+    .sitools-crt-screen::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 255, 255, .028) 0 1px,
+        rgba(0, 0, 0, .18) 1px 3px
+      );
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .sitools-crt-screen::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(circle at 22% 16%, rgba(255, 255, 255, .11) 0%, rgba(255, 255, 255, 0) 44%),
+        radial-gradient(ellipse 90% 80% at 50% 50%, transparent 58%, rgba(0, 0, 0, .55) 100%);
+      pointer-events: none;
+      z-index: 3;
+    }
+
+    .sitools-crt-svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    .sitools-scan-beam {
+      animation: sitools-scan-sweep 4.4s ease-in-out infinite;
+    }
+
+    .sitools-crt-chin {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 11px 6px 0;
+      color: #4d504a;
+      font: 700 10px/1 ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+      letter-spacing: .15em;
+      text-transform: uppercase;
+    }
+
+    .sitools-crt-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sitools-crt-knob {
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, #b5b7b1, #8a8d86);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, .55), 0 1px 2px rgba(0, 0, 0, .4);
+    }
+
+    .sitools-crt-led {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #5ce0b8;
+      box-shadow: 0 0 8px rgba(92, 224, 184, .9), inset 0 1px 1px rgba(255, 255, 255, .7);
+    }
+
+    @keyframes sitools-scan-sweep {
+      0%, 100% { transform: translateY(0); opacity: .4; }
+      50% { transform: translateY(62px); opacity: .95; }
+    }
+
+    @media (max-width: 760px) {
+      .sitools-feature { margin: -48px 0 56px; }
+      .sitools-feature-link { grid-template-columns: 1fr; }
+      .sitools-feature-copy { padding: 26px 22px 18px; }
+      .sitools-feature-stage { padding: 8px 20px 28px; }
+      .sitools-crt-chassis { padding: 12px 12px 14px; border-radius: 18px; }
+      .sitools-crt-bezel { padding: 8px; border-radius: 12px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .sitools-feature-link,
+      .sitools-crt-chassis,
+      .sitools-cta-arrow { transition: none; }
+      .sitools-scan-beam { animation: none; }
+      .sitools-feature-link:hover,
+      .sitools-feature-link:hover .sitools-crt-chassis,
+      .sitools-feature-link:focus-visible .sitools-crt-chassis,
+      .sitools-feature-link:hover .sitools-cta-arrow,
+      .sitools-feature-link:focus-visible .sitools-cta-arrow { transform: none; }
+    }
   </style>
 </head>
 <body>
@@ -616,19 +947,100 @@
             <p data-i18n="scoreboardDescription">簡潔直覺的比賽計分工具</p>
             </div>
           </a>
-          <a class="project" href="https://simonlo926.github.io/si-tools/" data-kind="tool" target="_blank" rel="noreferrer">
-            <div class="project-preview" aria-hidden="true" inert></div>
-            <div class="project-top">
-              <span class="project-no"><span data-i18n="categoryTool">TOOL</span> / 13</span>
-              <span class="project-arrow" aria-hidden="true">↗</span>
-            </div>
-            <div class="project-info">
-              <h3>si’s tools</h3>
-              <p>離線單據整理等小工具</p>
-            </div>
-          </a>
         </div>
         <p class="filter-empty" data-i18n="empty" hidden>這個分類還沒有作品。</p>
+      </section>
+
+      <section class="sitools-feature" aria-labelledby="sitools-feature-title">
+        <a
+          class="sitools-feature-link"
+          href="https://simonlo926.github.io/si-tools/"
+          target="_blank"
+          rel="noreferrer"
+          aria-labelledby="sitools-feature-title sitools-feature-action sitools-feature-external"
+          aria-describedby="sitools-feature-description"
+        >
+          <div class="sitools-feature-copy">
+            <div class="sitools-meta">
+              <span class="sitools-dot" aria-hidden="true"></span>
+              <span>LOCAL BROWSER TOOLS</span>
+              <span class="sitools-pill" data-i18n="sitoolsTag">本機處理 · 無需上傳</span>
+            </div>
+            <h2 id="sitools-feature-title">si’s tools</h2>
+            <p id="sitools-feature-description" data-i18n="sitoolsDescription">離線小工具與單據整理合集，支援本機 OCR 與 PDF 排版，檔案全程本機處理、無需上傳。</p>
+            <div class="sitools-tags" aria-hidden="true">
+              <span class="sitools-tag" data-i18n="sitoolsChipReceipt">單據整理</span>
+              <span class="sitools-tag" data-i18n="sitoolsChipOcr">離線 OCR</span>
+              <span class="sitools-tag" data-i18n="sitoolsChipPdf">匯出 PDF</span>
+            </div>
+            <div class="sitools-actions">
+              <span class="sitools-cta">
+                <span id="sitools-feature-action" data-i18n="sitoolsAction">進入合集</span>
+                <span class="sitools-cta-arrow" aria-hidden="true">↗</span>
+              </span>
+              <span class="sitools-ext-note" aria-hidden="true">si-tools · <span data-i18n="sitoolsNewTab">外部新分頁</span></span>
+            </div>
+            <span class="sitools-sr-only" id="sitools-feature-external" data-i18n="sitoolsExternalHint">（於新分頁開啟外部網站）</span>
+          </div>
+
+          <div class="sitools-feature-stage" aria-hidden="true">
+            <div class="sitools-crt-chassis">
+              <div class="sitools-crt-top">
+                <span>CH-01 // RECEIPT</span>
+                <span class="sitools-crt-vents"><i></i><i></i><i></i><i></i></span>
+              </div>
+              <div class="sitools-crt-bezel">
+                <div class="sitools-crt-screen">
+                  <svg class="sitools-crt-svg" viewBox="0 0 320 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <linearGradient id="sitools-beam" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#5ce0b8" stop-opacity="0"/>
+                        <stop offset="50%" stop-color="#5ce0b8" stop-opacity=".46"/>
+                        <stop offset="100%" stop-color="#5ce0b8" stop-opacity="0"/>
+                      </linearGradient>
+                    </defs>
+                    <g stroke="#5ce0b8" stroke-opacity=".1" stroke-width="1">
+                      <path d="M24 28H296M24 172H296M180 28V172"/>
+                    </g>
+                    <g transform="translate(38 30)">
+                      <path d="M12 10H108V128L100 123L92 128L84 123L76 128L68 123L60 128L52 123L44 128L36 123L28 128L20 123L12 128Z" fill="#122124" stroke="#d9ebe5" stroke-opacity=".82" stroke-width="1.4"/>
+                      <path d="M26 30H78M26 44H94M26 56H86M26 68H70M26 92H94" stroke="#b5d0c8" stroke-opacity=".55" stroke-width="2" stroke-linecap="round"/>
+                      <path d="M26 108H58M70 108H94" stroke="#5ce0b8" stroke-width="2.4" stroke-linecap="round"/>
+                      <polygon points="7,6 113,12 110,132 10,126" stroke="#5ce0b8" stroke-width="1.2" stroke-dasharray="4 3" fill="#5ce0b8" fill-opacity=".06"/>
+                      <circle cx="7" cy="6" r="3" fill="#5ce0b8"/>
+                      <circle cx="113" cy="12" r="3" fill="#5ce0b8"/>
+                      <circle cx="110" cy="132" r="3" fill="#5ce0b8"/>
+                      <circle cx="10" cy="126" r="3" fill="#5ce0b8"/>
+                      <rect class="sitools-scan-beam" x="12" y="24" width="96" height="14" fill="url(#sitools-beam)"/>
+                    </g>
+                    <g transform="translate(194 36)" font-family="ui-monospace,Menlo,Consolas,monospace">
+                      <text x="0" y="10" fill="#5ce0b8" font-size="8.5" letter-spacing="1.6">OFFLINE OCR</text>
+                      <rect x="0" y="20" width="92" height="22" rx="4" fill="#122124" stroke="#5ce0b8" stroke-opacity=".35"/>
+                      <text x="8" y="34" fill="#efeee9" font-size="9" letter-spacing=".8">MOP · +CUSTOM</text>
+                      <text x="0" y="60" fill="#8ea39d" font-size="8" letter-spacing="1.2">A3 / A4 GRID</text>
+                      <g stroke="#d9ebe5" stroke-opacity=".48" stroke-width="1" fill="#101b1e">
+                        <rect x="0" y="68" width="26" height="26" rx="2"/>
+                        <rect x="33" y="68" width="26" height="26" rx="2"/>
+                        <rect x="66" y="68" width="26" height="26" rx="2"/>
+                        <rect x="0" y="100" width="26" height="26" rx="2"/>
+                        <rect x="33" y="100" width="26" height="26" rx="2"/>
+                        <rect x="66" y="100" width="26" height="26" rx="2" stroke="#5ce0b8" stroke-opacity=".8"/>
+                      </g>
+                    </g>
+                  </svg>
+                </div>
+              </div>
+              <div class="sitools-crt-chin">
+                <span>SI-CRT // 01</span>
+                <span class="sitools-crt-controls">
+                  <span class="sitools-crt-knob"></span>
+                  <span class="sitools-crt-knob"></span>
+                  <span class="sitools-crt-led"></span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </a>
       </section>
     </main>
 
