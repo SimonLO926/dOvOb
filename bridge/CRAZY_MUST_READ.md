@@ -1,5 +1,9 @@
 # Crazy 關卡製作必讀
 
+## 怠惰與憤怒 · 2026-12-31
+
+使用者要求先做最後兩位 Boss。[獨立雙關試作](../memory/notes/tide-cinder.md)暫定怠惰接月光、憤怒避火柱，各三個挑戰。先查進度及交付狀態。未正式接線，勿動原本機怠惰 r2、五關存檔或卡帶。
+
 ## 持久記憶工作流程（2026-10-14 使用者要求）
 
 每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必須寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
