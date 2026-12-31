@@ -2,9 +2,9 @@
 
 ## 持久記憶工作流程（2026-10-14 使用者要求）
 
-每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必须寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
+每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必須寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
 
-最新使用者要求優先，記憶不能代替讀實際檔案與驗證，亦不能保證每個 agent 自動遵守。使用者已授權把記憶及本工作流程放 GitHub；這不是第五 Boss 的 OK，也沒有授權推送其遊戲／素材、發布 Preview 或正式整合。
+最新使用者要求優先。記憶用於交接，仍須讀取實際檔案、核對版本並驗證。接手暴食時參閱[暴食試玩紀錄](../memory/notes/gluttony-1.2.40.md)。舊紀錄中的批准限於當次工作，不能推定新授權。保留原有 Boss、卡帶與正式存檔。
 
 ## r17 階段過場避免誤退
 

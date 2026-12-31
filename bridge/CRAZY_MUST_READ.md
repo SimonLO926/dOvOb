@@ -2,9 +2,9 @@
 
 ## 持久記憶工作流程（2026-10-14 使用者要求）
 
-每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必须寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
+每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必須寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
 
-最新使用者要求優先，記憶不能代替讀實際檔案與驗證，亦不能保證每個 agent 自動遵守。2026-10-15 最新授權：使用者明確允許本次推送第五 Boss 暴食 r3 遊戲／素材及建立 PR，取代先前只准 memory 的限制；沒有授權合併、部署、公開發布或正式接線。保留前四 Boss／卡帶／正式存檔。歷史禁止 Boss PR 的段落不覆蓋本次授權。當前行為及實測見[暴食 r3](GLUTTONY_PREVIEW.md)。
+最新使用者要求優先。記憶用於交接，仍須讀取實際檔案、核對版本並驗證。接手暴食時參閱[暴食試玩紀錄](../memory/notes/gluttony-1.2.40.md)。舊紀錄中的批准限於當次工作，不能推定新授權。保留原有 Boss、卡帶與正式存檔。
 
 ## 1.2.37：正式卡帶選關效能優化
 

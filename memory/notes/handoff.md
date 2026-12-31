@@ -1,5 +1,11 @@
 # 工作位置與驗證證據
 
+## 恢復暴食工作
+
+先核對[目前進度](../progress.md)、[待辦](../todo.md)、[最新要求](latest-requirements.md)及[1.2.40 交接](gluttony-1.2.40.md)。正式版已有第五關。下列 r1、r2 路徑與工具是舊環境紀錄，不可用舊包覆蓋新版本或依舊日誌推定工作區、工具及授權。
+
+## r1、r2 歷史環境
+
 基準 repo：SimonLO926/dOvOb，工作區 `/workspace/dOvOb`。本地未提交 r1 放在 `bridge/gluttony/`、`bridge/gluttony-preview.html`、`source-assets/gluttony/`。必讀文件入口根 AGENTS.md；另讀 bridge/AGENTS.md、USER_REQUIREMENTS_MUST_READ.md、BOSS_UI_MUST_READ.md、CRAZY_MUST_READ.md、FILMING_GUIDE.md、ASSET_SIZE.md 及各 Preview 指南。附件原文 `source-assets/gluttony/design/gluttony-design-original.md`。
 
 r1 交付／證據：`/workspace/artifacts/gluttony-preview-r1/`。有 534 Node 測試紀錄、四比例 128 場景 browser-audit、real-gameplay、transition-fixtures、audio-crops、package-check。它們是 r1 歷史驗证；明確使用 fixture／模擬時計的項目不能宣稱自然完整通關或實體設備驗證。

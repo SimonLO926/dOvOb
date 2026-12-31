@@ -1,6 +1,6 @@
 # Bridge 遊戲容量與壓縮
 
-## 2026-10-18 全遊戲瘦身／1.2.40（待PR驗證）
+## 2026-10-18 全遊戲瘦身／1.2.40（PR #84 已合併）
 
 從master e012dc14獨立perf/game-slim製作，不混入僅本地Sloth。貪婪六曲由256k轉完整128kbps／44.1kHz／立體聲，22,125,232→11,061,963 bytes（−50.0%），時長差皆<0.15秒，原檔逐位元存source-assets/greed/music。16張RGB場景從原PNG製作最長邊1280／nearest／q88 WebP，節省2,239,998 bytes，舊運行WebP另存；不動原貓、透明角色、圖集格位或字型。閒置的貪婪立繪精靈、舊嫉妒塔羅／六格結局共2,569,006 bytes移到source-assets，保留原檔。按場景快取圖片；前三Boss音樂改沿既有兩串流播放，僅請求當前曲、每曲獨立續播與淡出入；修正priming未完成被tick暫停及舊metadata回呼覆蓋新曲的問題。
 
@@ -8,14 +8,14 @@ Bridge內容總量約134.29→118.43MB（−11.8%，含文檔測試，非Jekyll�
 
 571 Node＋4卡帶幾何通過；四比例390×844／844×390／1024×768／1280×900×主頁／卡帶／五Boss共28組前後對照，0pageerror／缺檔。桌面嫉妒冷首屏8,422,053→1,733,769 HTTP bytes（−79.4%），本地HTTP無壓縮固定2秒樣本；前三Boss進關曲目請求6／8／7→1／1／1，不稱整曲已全部下載。貪婪／傲慢／嫉妒真HTMLAudio播放、暫停、三曲切換／淘汰後續播與六張嫉妒結局decode通過；263項原始素材／字型／原貓SHA逐一通過。Chromium模擬，非實體Safari或自然完整Boss通關。細節與證據在source-assets/optimization-1.2.40，四比例截圖和美術前後對照在工作區work/slim-audit。CI增加實際Jekyll產物容量／來源排除／原檔保留檢查及卡帶bundle cmp。
 
-下一步：推送獨立瘦身PR並等CI實際Jekyll結果；未合併部署。怠惰r2保留原工作區與8767本地服務，不帶入本PR，也不改玩法／解鎖／通關資料。
+後續核對 PR #84 已合併，[CI 及 Jekyll 驗證通過](https://github.com/SimonLO926/dOvOb/actions/runs/39052715472)。當時怠惰 r2 另存於本地，未列入該 PR，玩法、解鎖及通關資料保持不變。
 
 
 ## 持久記憶工作流程（2026-10-14 使用者要求）
 
-每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必须寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
+每次開始或恢復工作前，先讀 [memory/progress.md](../memory/progress.md)、[memory/todo.md](../memory/todo.md) 及 [最新要求](../memory/notes/latest-requirements.md)，再依本文件核對遠端、分支、未提交修改及授權。重要發現、中間狀態、完成項目與驗證證據必須寫回 memory；每完成一階段更新待辦，並在 progress.md 寫「下次恢復時應從哪裡繼續」。接近限額或交接前先寫回；整理記憶不能恢復已取消設定。
 
-最新使用者要求優先，記憶不能代替讀實際檔案與驗證，亦不能保證每個 agent 自動遵守。2026-10-15 最新授權：使用者明確允許本次推送第五 Boss 暴食 r3 遊戲／素材及建立 PR，取代先前只准 memory 的限制；沒有授權合併、部署、公開發布或正式接線。保留前四 Boss／卡帶／正式存檔。歷史禁止 Boss PR 的段落不覆蓋本次授權。當前行為及實測見[暴食 r3](GLUTTONY_PREVIEW.md)。
+最新使用者要求優先。記憶用於交接，仍須讀取實際檔案、核對版本並驗證。接手暴食時參閱[暴食試玩紀錄](../memory/notes/gluttony-1.2.40.md)。舊紀錄中的批准限於當次工作，不能推定新授權。保留原有 Boss、卡帶與正式存檔。
 
 ## 1.2.37：正式卡帶選關效能優化
 
